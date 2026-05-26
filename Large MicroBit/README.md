@@ -12,9 +12,9 @@ The main Micro:Bit print consists of three STL files:
  * Large-MicroBit-PCB.stl
  * Large-MicroBit-Color.stl
 
-The "Main" file is the body of the Micro:Bit, with the "Color" and "PCB" parts complete things by adding color to make it look like a real Micro:Bit.
+The "Main" file is the body of the Micro:Bit, with the "Color" and "PCB" parts completinh things by adding color to make it look like a real Micro:Bit.
 
-We use Bambu Studio as our slicing software, and when you drag all three files into the software it will ask if you want to load all files as a single object with multiple parts. Click the 'Yes' button to proceed and it will assemble the parts properly in the software. You can then select each part and assign it the proper color.
+We use **Bambu Studio** as our slicing software. When you drag all three files into the software it will ask if you want to **load all files as a single object with multiple parts**. Click the 'Yes' button to proceed and it will assemble the parts properly aligned in the software. You can then select each part and assign it the proper color.
 
 Set the **Main** part to black, the **PCB** part to gold (to look like copper traces) and the **Color** to whatever color you like. We found that blue works well, green and red are okay, and yellow not as much. It's best to choose a color that isn't too light as it's just a few layers of the print and the black may dim/dull lighter colors.
 
