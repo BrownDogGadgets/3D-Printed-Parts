@@ -38,6 +38,8 @@ You will also need 2 LEGO Technic Pins to mount the NeoPixel Holder onto the Rov
 
 ![Rover NeoPixel Beam Holder](Images/Rover-NeoPixel-Beam-Holder-0355.jpg)
 
+![Rover NeoPixel Beam Holder](Images/Rover-NeoPixel-Beam-Holder-STL.png)
+
 
 ---
 
