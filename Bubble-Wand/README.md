@@ -6,8 +6,7 @@ There are three different versions. We prefer the one with three heads, but you 
 
 This file can be printed on a standard FFF (Fused Filament Fabrication) desktop printer without support.
 
-Check out the guide for usage: https://learn.browndoggadgets.com/
-
+Check out the guide for usage: https://learn.browndoggadgets.com/Guide/Bubble+Wand/1009 
 
 ## Assembly Hardware
 
