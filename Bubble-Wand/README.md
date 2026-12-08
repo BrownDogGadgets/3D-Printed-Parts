@@ -1,6 +1,6 @@
 # Bubble Wand
 
-We created a custom Bubble Wand for our micro:bit powered Bubble Machine. It can conect to a LEGO Technic Beam with a few LEGO Technic Pins.
+We created a custom Bubble Wand for our micro:bit powered Bubble Machine. It can connect to a LEGO Technic Beam with a few LEGO Technic Pins.
 
 There are three different versions. We prefer the one with three heads, but you can experiment to see which works the best for you.
 
